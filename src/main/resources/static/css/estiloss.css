@@ -1,0 +1,89 @@
+/* Estilo general del cuerpo */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4; /* Fondo gris claro */
+  color: #333; /* Texto gris oscuro */
+}
+
+/* Estilo para los encabezados */
+h1 {
+  color: #1e90ff; /* Azul (Dodger Blue) */
+  text-align: center;
+}
+
+/* Estilo para la tabla */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 20px;
+  background-color: #fff; /* Fondo blanco */
+  color: #333; /* Texto gris oscuro */
+  border: 1px solid #ddd; /* Bordes gris claro */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+}
+
+/* Estilo para las celdas */
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+/* Estilo para las cabeceras de la tabla */
+th {
+  background-color: #1e90ff; /* Azul (Dodger Blue) */
+  color: #fff; /* Letra blanca */
+}
+
+/* Estilo para las filas pares */
+tr:nth-child(even) {
+  background-color: #f9f9f9; /* Fondo gris muy claro */
+}
+
+/* Estilo para el formulario de edición */
+form {
+  width: 50%;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff; /* Fondo blanco */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border: 1px solid #ddd; /* Borde gris claro */
+}
+
+/* Estilo para los campos del formulario */
+form input[type="text"], form input[type="email"], form input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+/* Estilo para el botón */
+form input[type="submit"] {
+  background-color: #1e90ff; /* Azul (Dodger Blue) */
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+}
+
+form input[type="submit"]:hover {
+  background-color: #155b9c; /* Azul más oscuro */
+}
+
+/* Enlaces de acciones */
+a {
+  color: #1e90ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}

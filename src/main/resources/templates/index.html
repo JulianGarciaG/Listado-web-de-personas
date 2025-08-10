@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/estiloss.css/">
+    <title>hola</title>
+</head>
+<body>
+    <h1>Listado de personas</h1>    
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>IDENTIFICACION</th>
+                <th>NOMBRE COMPLETO</th>
+                <th>CORREO</th>
+                <th>FICHA</th>
+                <th>ACCIONES</th>
+
+            </tr>
+        </thead>
+        <tbody>
+            {{#personaJAGG}}
+            <tr>
+                <td>{{ idPersona }}</td>
+                <td>{{ identificacion }}</td>
+                <td>{{ nombres }} {{ apellidos }}</td>
+                <td>{{ correo }}</td>
+                <td>{{ ficha }}</td>
+                <td>
+                    <a href="/editar/persona/{{ idPersona }}">Editar</a>
+                    <a href="/eliminar/persona/{{ idPersona }}">Eliminar</a>
+                </td>
+            </tr>
+            {{/personaJAGG}}
+        </tbody>
+    </table>
+    <h4 style="color: crimson">{{ mensaje }}</h4>
+
+    <form action="/insertar/persona" method="post">
+        <input type="text" name="identificacion" required placeholder="IDENTIFICACION">
+        <input type="text" name="nombres" required placeholder="NOMBRES">
+        <input type="text" name="apellidos" required placeholder="APELLIDOS">
+        <input type="email" name="correo" required placeholder="CORREO">
+        <input type="number" name="ficha" required placeholder="FICHA">
+        <input type="submit" value="INSERTAR">
+
+    </form>
+
+</body>
+</html>

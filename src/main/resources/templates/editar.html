@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/css/estiloss.css/">
+    <title>Actualiza</title>
+</head>
+<body>
+    <form action="/actualizar" method="post">
+        <input type="number" value="{{ persona.idPersona }}" disabled>
+        <br>
+        <input type="text" name="identificacion" value="{{ persona.identificacion }}" required placeholder="IDENTIFICACION">
+        <br>
+
+        <input type="text" name="nombres" value="{{ persona.nombres }}" required placeholder="NOMBRE">
+        <br>
+        <input type="text" name="apellidos" value="{{ persona.apellidos }}" required placeholder="APELLIDOS">
+        <br>
+        <input type="email" name="correo" value="{{ persona.correo }}" required placeholder="CORREO">
+        <br>
+        <input type="number" name="ficha" value="{{ persona.ficha }}" required placeholder="FICHA">
+        <br>
+        <input type="hidden" name="idPersona" value="{{ persona.idPersona }}">
+        <br>
+        <input type="submit" value="ACTUALIZAR">
+
+    </form>
+
+</body>
+</html>
